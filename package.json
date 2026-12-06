@@ -1,0 +1,32 @@
+{
+  "name": "gilan-vetlab-statcalc",
+  "version": "1.0.0",
+  "description": "آزمایشگاه مرکزی دامپزشکی استان گیلان — محاسبه‌گر میانگین و CV%",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win portable --x64 --ia32"
+  },
+  "devDependencies": {
+    "electron": "^31.0.0",
+    "electron-builder": "^24.13.3"
+  },
+  "build": {
+    "appId": "ir.ivo.gilan.statcalc",
+    "productName": "GilanVetLab-StatCalc",
+    "files": [
+      "main.js",
+      "tailwind.config.js",
+      "images/**/*",
+      "screens/**/*"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "portable",
+          "arch": ["x64", "ia32"]
+        }
+      ]
+    }
+  }
+}
