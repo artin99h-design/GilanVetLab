@@ -15,11 +15,9 @@
     "appId": "ir.ivo.gilan.statcalc",
     "productName": "GilanVetLab-StatCalc",
     "files": [
-      "main.js",
-      "tailwind.config.js",
-      "images/**/*",
-      "screens/**/*"
-    ],
+  "main.js",
+  "code.html"
+],
     "win": {
       "target": [
         {
